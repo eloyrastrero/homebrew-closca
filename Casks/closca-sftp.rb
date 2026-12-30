@@ -1,6 +1,6 @@
 cask "closca-sftp" do
-  version "0.1.1"
-  sha256 "41bf458eb439802efd3438bde0b3639e5612bf65cd52eb6fd45ab5622a8f7e81"
+  version "0.2.0"
+  sha256 "3c76aa3ca39f7a92394a1aee6946b979dda684f7d68603d5fc91c2e5eedeeb6f"
 
   url "https://github.com/eloyrastrero/closca-sftp/releases/download/v#{version}/closca-sftp-#{version}.dmg"
   name "Closca SFTP"
